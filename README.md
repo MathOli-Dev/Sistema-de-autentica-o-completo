@@ -54,3 +54,11 @@ Código em `src/main/java/com/exemplo/auth`: controllers (HTTP), `AuthService` (
 - [ ] Limite de tentativas de login
 - [ ] Envio real de e-mail
 - [ ] PostgreSQL com migrations
+
+---
+
+## 👤 Autor
+
+Feito por **Matheus** — [@MathOli-Dev](https://github.com/MathOli-Dev)
+
+Projeto desenvolvido para praticar desenvolvimento back-end em Java.
